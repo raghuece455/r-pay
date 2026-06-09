@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@types/react": "^19.1.5",
-    "vitest": "^3.1.4"
+    "vitest": "^3.2.6"
   }
 }
 
